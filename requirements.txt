@@ -1,0 +1,6 @@
+requests
+python-dotenv
+pdfplumber
+pygame
+flask
+reportlab
