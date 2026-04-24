@@ -1,5 +1,7 @@
 # Local AI Agent
 
+Youtube Demo: https://youtu.be/URiL0cZwBaI
+
 A local AI agent that runs entirely on my laptop using Ollama and Gemma 3 (4B) — no API keys, no cloud, no data leaving my machine. It launches apps on command and reads bank-statement PDFs to categorize my spending. Built in under 500 lines of Python. An agent is just a loop around a model.
 
 ## Capabilities
